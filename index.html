@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>মোঃ খালিদ হাসান - ইন্ডাস্ট্রিয়াল রোবট অপারেটর পোর্টফোলিও</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom Font for better Bangla rendering and professional look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Noto+Sans+Bengali:wght@100..900&display=swap');
+        
+        body {
+            font-family: 'Noto Sans Bengali', 'Inter', sans-serif;
+            background-color: #0d1117; /* Dark background */
+            color: #c9d1d9; /* Light text color */
+        }
+        .section-card {
+            background-color: #161b22;
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+            border: 1px solid #30363d;
+            margin-bottom: 2.5rem;
+        }
+        .link-style {
+            color: #58a6ff;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .link-style:hover {
+            color: #8b949e;
+        }
+        /* Style for placeholder boxes (for images/videos) */
+        .placeholder-box {
+            background-color: #21262d;
+            border: 2px dashed #30363d;
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 0.5rem;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #8b949e;
+        }
+        .spinner {
+            border: 4px solid rgba(255, 255, 255, 0.1);
+            border-top: 4px solid #58a6ff;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        /* Mobile optimization for buttons */
+        .header-btn {
+            width: 100%;
+            text-align: center;
+        }
+        @media (min-width: 768px) {
+            .header-btn {
+                width: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="max-w-4xl mx-auto p-4 sm:p-6 lg:p-8">
+
+    <!-- Utility Buttons & Interactive Search Bar -->
+    <div class="flex flex-col md:flex-row justify-between items-center mb-8 space-y-4 md:space-y-0 md:space-x-4">
+        
+        <!-- Search Input & Button -->
+        <div class="flex w-full md:w-3/4 space-x-2">
+            <input id="mainSearchInput" type="text" 
+                   placeholder="আপনার দক্ষতা সম্পর্কে প্রশ্ন করুন (যেমন: PLC Logic কী?)" 
+                   class="flex-grow p-2 rounded-lg bg-gray-700 border border-gray-600 text-white placeholder-gray-400 focus:ring-indigo-500 focus:border-indigo-500">
+            <button onclick="handleSearchQuery()" id="searchButton" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white font-medium rounded-lg transition duration-200 flex items-center justify-center">
+                <span id="searchBtnText">🔍 Search Portfolio</span>
+            </button>
+        </div>
+        
+        <!-- Language Toggle -->
+        <button id="langToggleBtn" onclick="toggleLanguage()" class="w-full md:w-auto px-4 py-2 bg-gray-700 hover:bg-gray-600 text-white font-medium rounded-lg transition duration-200 text-sm">
+            View in English
+        </button>
+    </div>
+
+    <!-- Search Results Display Area (Hidden by default) -->
+    <div id="searchResultsArea" class="section-card hidden border-2 border-indigo-500/50">
+        <h2 id="searchTitle" class="text-xl font-semibold mb-3 text-indigo-400"></h2>
+        <p id="searchTextOutput" class="text-gray-300 mb-4"></p>
+        <audio id="searchAudioPlayer" controls class="w-full hidden mb-2"></audio>
+        <p id="searchStatus" class="text-sm text-yellow-400 mt-2 hidden"></p>
+        <p id="searchSources" class="text-xs text-gray-500 mt-4"></p>
+    </div>
+
+
+    <!-- START BANGLA CONTENT BLOCK -->
+    <div id="lang-bn">
+        <!-- Header / Introduction Section -->
+        <header class="text-center mb-8">
+            <p class="text-sm uppercase tracking-wider text-green-400 mb-2">🏠 হোম / পরিচিতি</p>
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-white mb-2">মোঃ খালিদ হাসান</h1>
+            <p class="text-xl sm:text-2xl font-light text-gray-400">ইন্ডাস্ট্রিয়াল রোবট অপারেটর | COBOT | PLC বেসিকস | সিমুলেশন</p>
+        </header>
+
+        <div class="section-card">
+            <h2 class="text-2xl font-semibold mb-4 border-b border-gray-700 pb-2">সারসংক্ষেপ</h2>
+            <p class="text-lg leading-relaxed mb-4">
+                আমি একজন প্রশিক্ষিত Industrial Robot Operator। BITAC–এর CBLM ভিত্তিক কোর্সের মাধ্যমে রোবট অপারেশন, প্রোগ্রামিং, COBOT interaction এবং Safety–তে হাতে‑কলমে অভিজ্ঞতা অর্জন করেছি। আমার লক্ষ্য—উৎপাদনশীলতা বৃদ্ধি, নিরাপদ অপারেশন এবং Industry 4.0 অটোমেশন-এ দক্ষতা তৈরি করা।
+            </p>
+            <a href="[Add your CV link here]" target="_blank" class="inline-block px-6 py-2 bg-green-600 hover:bg-green-700 text-white font-medium rounded-lg transition duration-200">
+                Download CV: [CV লিংক যোগ করুন]
+            </a>
+        </div>
+
+        <!-- Technical Skills Section (BN) -->
+        <div class="section-card">
+            <h2 class="text-2xl font-semibold flex items-center mb-6">
+                <span class="mr-3 text-yellow-500">⚙️</span> টেকনিক্যাল দক্ষতা
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Column 1: Robot Operation Skills -->
+                <div>
+                    <h3 class="text-xl font-medium mb-3 text-orange-400">রোবট অপারেশন দক্ষতা</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-300">
+                        <li>Robot Jogging (Manual Mode)</li>
+                        <li>Home/Reference Position</li>
+                        <li>Point Teaching (P1, P2, P3…)</li>
+                        <li>Basic Program Creation</li>
+                        <li>Pick & Place Operation</li>
+                        <li>Alarm Detection & Reset</li>
+                        <li>Teach Pendant Handling</li>
+                    </ul>
+                </div>
+
+                <!-- Column 2: COBOT & Automation Skills -->
+                <div>
+                    <h3 class="text-xl font-medium mb-3 text-orange-400">কোবট ও অটোমেশন দক্ষতা</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-300">
+                        <li class="font-bold pt-4 md:pt-0">Collaborative Robot (COBOT)</li>
+                        <li>Hand-Guiding</li>
+                        <li>Drag-to-Teach</li>
+                        <li>Safe Interaction & Soft Limits</li>
+                        <li class="font-bold pt-4">Automation & Industrial Skills</li>
+                        <li>Basic PLC Logic</li>
+                        <li>Sensor Analysis (Proximity, IR, Photoelectric)</li>
+                        <li>Relay Logic</li>
+                        <li>Pneumatic Sequence Control</li>
+                        <li>Safety Protocol (ISO 10218-1)</li>
+                    </ul>
+                </div>
+                
+                <div class="md:col-span-2">
+                    <h3 class="text-xl font-medium mb-3 text-orange-400">সিমুলেশন দক্ষতা</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-300">
+                        <li>RoboDK / MotoSim / ROBOGUIDE (যেটি ব্যবহার করেছেন তার নাম লিখুন)</li>
+                        <li>Path Creation & Visualization</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Practical Demonstration Videos Section (BN) -->
+        <div class="section-card">
+            <h2 class="text-2xl font-semibold flex items-center mb-6">
+                <span class="mr-3 text-blue-500">🎥</span> ব্যবহারিক প্রদর্শনী ভিডিও
+            </h2>
+            
+            <p class="text-sm text-gray-400 mb-4">(এখানে আপনি পরে নিজের ভিডিও লিংক যোগ করবেন)</p>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Robot Operation -->
+                <div>
+                    <h3 class="font-bold text-lg mb-2 text-blue-300">রোবট অপারেশন</h3>
+                    <ul class="space-y-2">
+                        <li><a href="[Add Link]" class="link-style">Robot Jogging Demo → [লিংক যোগ করুন]</a></li>
+                        <li><a href="[Add Link]" class="link-style">Home Position Return → [লিংক যোগ করুন]</a></li>
+                        <li><a href="[Add Link]" class="link-style">Point Teaching + Program Run → [লিংক যোগ করুন]</a></li>
+                        <li><a href="[Add Link]" class="link-style">Pick & Place Routine → [লিংক যোগ করুন]</a></li>
+                        <li><a href="[Add Link]" class="link-style">Alarm Reset & Troubleshooting → [লিংক যোগ করুন]</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Collaborative Robot (COBOT) -->
+                <div>
+                    <h3 class="font-bold text-lg mb-2 text-blue-300">কোলাবোরেটিভ রোবট (COBOT)</h3>
+                    <ul class="space-y-2">
+                        <li><a href="[Add Link]" class="link-style">Hand-Guiding Movement → [লিংক যোগ করুন]</a></li>
+                        <li><a href="[Add Link]" class="link-style">Safety Stop Demonstration → [লিংক যোগ করুন]</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Simulation Works -->
+                <div>
+                    <h3 class="font-bold text-lg mb-2 text-blue-300">সিমুলেশন কাজ</h3>
+                    <ul class="space-y-2">
+                        <li><a href="[Add Link]" class="link-style">Robot Path Simulation → [লিংক যোগ করুন]</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Training & Certification Section (BN) -->
+        <div class="section-card">
+            <h2 class="text-2xl font-semibold flex items-center mb-6">
+                <span class="mr-3 text-teal-400">📜</span> প্রশিক্ষণ ও সার্টিফিকেট
+            </h2>
+            
+            <div class="space-y-4">
+                <h3 class="text-xl font-medium text-white">Industrial Robot Operation & Troubleshooting</h3>
+                <p class="text-lg">ইনস্টিটিউট: BITAC (Bangladesh Industrial Technical Assistance Centre)</p>
+                <p class="text-lg">প্রশিক্ষণ ফ্রেমওয়ার্ক: CBLM (Competency Based Learning Material)</p>
+                
+                <div class="mt-4">
+                    <h4 class="font-bold text-base text-teal-300 mb-2">মূল দক্ষতা (Key Competencies Learned)</h4>
+                    <ul class="list-disc pl-5 space-y-1 text-gray-300">
+                        <li>Operate Robotic Arm in Simulation</li>
+                        <li>Perform Robotic Program</li>
+                        <li>Operate Collaborative Robot (COBOT)</li>
+                        <li>Demonstrate Occupational Health & Safety (OHS)</li>
+                        <li>Analyze Industrial Sensors</li>
+                        <li>Operate Basic PLC</li>
+                        <li>Perform Relay & Pneumatic Sequence</li>
+                    </ul>
+                </div>
+                <a href="[Upload PDF]" target="_blank" class="inline-block mt-4 px-4 py-1.5 bg-gray-700 hover:bg-gray-600 text-white text-sm font-medium rounded-lg transition duration-200">
+                    সার্টিফিকেট: [PDF লিংক যোগ করুন]
+                </a>
+            </div>
+        </div>
+        
+        <!-- Contact Information Section (BN) -->
+        <div class="section-card">
+            <h2 class="text-2xl font-semibold flex items-center mb-6">
+                <span class="mr-3 text-cyan-400">📩</span> যোগাযোগ তথ্য
+            </h2>
+
+            <div class="space-y-3 text-lg">
+                <p><span class="font-medium w-32 inline-block">নাম:</span> মোঃ খালিদ হাসান</p>
+                <p><span class="font-medium w-32 inline-block">ইমেইল:</span> <a href="mailto:mdkhalidhasansakib123@gmail.com" class="link-style">mdkhalidhasansakib123@gmail.com</a></p>
+                <p><span class="font-medium w-32 inline-block">ফোন:</span> <a href="tel:+8801572920519" class="link-style">+8801572920519</a></p>
+                <p><span class="font-medium w-32 inline-block">লিঙ্কডইন:</span> <a href="https://www.linkedin.com/in/md-khalid-hassan-" target="_blank" class="link-style">md-khalid-hassan-</a></p>
+                <div class="pt-3">
+                    <a href="[Add your CV link here]" target="_blank" class="inline-block px-6 py-2 bg-green-600 hover:bg-green-700 text-white font-medium rounded-lg transition duration-200">
+                        Download CV: [CV লিংক]
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer (BN) -->
+        <footer class="text-center text-sm mt-8 text-gray-500 pb-10">
+            <p>© 2025 মোঃ খালিদ হাসান। ইন্ডাস্ট্রিয়াল রোবট অপারেটর পোর্টফোলিও।</p>
+        </footer>
+    </div>
+    <!-- END BANGLA CONTENT BLOCK -->
+
+    <!-- START ENGLISH CONTENT BLOCK (Initially Hidden) -->
+    <div id="lang-en" class="hidden">
+        <!-- Header / Introduction Section (EN) -->
+        <header class="text-center mb-8">
+            <p class="text-sm uppercase tracking-wider text-green-400 mb-2">🏠 Home / Introduction</p>
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-white mb-2">MD. KHALID HASSAN</h1>
+            <p class="text-xl sm:text-2xl font-light text-gray-400">Industrial Robot Operator | COBOT | PLC Basics | Simulation</p>
+        </header>
+
+        <div class="section-card">
+            <h2 class="text-2xl font-semibold mb-4 border-b border-gray-700 pb-2">Summary</h2>
+            <p class="text-lg leading-relaxed mb-4">
+                I am a trained Industrial Robot Operator. I gained hands-on experience in robot operation, programming, COBOT interaction, and Safety through the CBLM-based course at BITAC. My goal is to increase productivity, ensure safe operation, and build expertise in Industry 4.0 automation.
+            </p>
+            <a href="[Add your CV link here]" target="_blank" class="inline-block px-6 py-2 bg-green-600 hover:bg-green-700 text-white font-medium rounded-lg transition duration-200">
+                Download CV: [Add CV Link]
+            </a>
+        </div>
+
+        <!-- Technical Skills Section (EN) -->
+        <div class="section-card">
+            <h2 class="text-2xl font-semibold flex items-center mb-6">
+                <span class="mr-3 text-yellow-500">⚙️</span> Technical Skills
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Column 1: Robot Operation Skills -->
+                <div>
+                    <h3 class="text-xl font-medium mb-3 text-orange-400">Robot Operation Skills</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-300">
+                        <li>Robot Jogging (Manual Mode)</li>
+                        <li>Home/Reference Position</li>
+                        <li>Point Teaching (P1, P2, P3…)</li>
+                        <li>Basic Program Creation</li>
+                        <li>Pick & Place Operation</li>
+                        <li>Alarm Detection & Reset</li>
+                        <li>Teach Pendant Handling</li>
+                    </ul>
+                </div>
+
+                <!-- Column 2: COBOT & Automation Skills -->
+                <div>
+                    <h3 class="text-xl font-medium mb-3 text-orange-400">COBOT & Automation Skills</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-300">
+                        <li class="font-bold pt-4 md:pt-0">Collaborative Robot (COBOT)</li>
+                        <li>Hand-Guiding</li>
+                        <li>Drag-to-Teach</li>
+                        <li>Safe Interaction & Soft Limits</li>
+                        <li class="font-bold pt-4">Automation & Industrial Skills</li>
+                        <li>Basic PLC Logic</li>
+                        <li>Sensor Analysis (Proximity, IR, Photoelectric)</li>
+                        <li>Relay Logic</li>
+                        <li>Pneumatic Sequence Control</li>
+                        <li>Safety Protocol (ISO 10218-1)</li>
+                    </ul>
+                </div>
+                
+                <div class="md:col-span-2">
+                    <h3 class="text-xl font-medium mb-3 text-orange-400">Simulation Skills</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-300">
+                        <li>RoboDK / MotoSim / ROBOGUIDE (Enter the name you used)</li>
+                        <li>Path Creation & Visualization</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Practical Demonstration Videos Section (EN) -->
+        <div class="section-card">
+            <h2 class="text-2xl font-semibold flex items-center mb-6">
+                <span class="mr-3 text-blue-500">🎥</span> Practical Demonstration Videos
+            </h2>
+            
+            <p class="text-sm text-gray-400 mb-4">(You will add your video links here later)</p>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Robot Operation -->
+                <div>
+                    <h3 class="font-bold text-lg mb-2 text-blue-300">Robot Operation</h3>
+                    <ul class="space-y-2">
+                        <li><a href="[Add Link]" class="link-style">Robot Jogging Demo → [Add Link]</a></li>
+                        <li><a href="[Add Link]" class="link-style">Home Position Return → [Add Link]</a></li>
+                        <li><a href="[Add Link]" class="link-style">Point Teaching + Program Run → [Add Link]</a></li>
+                        <li><a href="[Add Link]" class="link-style">Pick & Place Routine → [Add Link]</a></li>
+                        <li><a href="[Add Link]" class="link-style">Alarm Reset & Troubleshooting → [Add Link]</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Collaborative Robot (COBOT) -->
+                <div>
+                    <h3 class="font-bold text-lg mb-2 text-blue-300">Collaborative Robot (COBOT)</h3>
+                    <ul class="space-y-2">
+                        <li><a href="[Add Link]" class="link-style">Hand-Guiding Movement → [Add Link]</a></li>
+                        <li><a href="[Add Link]" class="link-style">Safety Stop Demonstration → [Add Link]</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Simulation Works -->
+                <div>
+                    <h3 class="font-bold text-lg mb-2 text-blue-300">Simulation Works</h3>
+                    <ul class="space-y-2">
+                        <li><a href="[Add Link]" class="link-style">Robot Path Simulation → [Add Link]</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Training & Certification Section (EN) -->
+        <div class="section-card">
+            <h2 class="text-2xl font-semibold flex items-center mb-6">
+                <span class="mr-3 text-teal-400">📜</span> Training & Certification
+            </h2>
+            
+            <div class="space-y-4">
+                <h3 class="text-xl font-medium text-white">Industrial Robot Operation & Troubleshooting</h3>
+                <p class="text-lg">Institute: BITAC (Bangladesh Industrial Technical Assistance Centre)</p>
+                <p class="text-lg">Training Framework: CBLM (Competency Based Learning Material)</p>
+                
+                <div class="mt-4">
+                    <h4 class="font-bold text-base text-teal-300 mb-2">Key Competencies Learned</h4>
+                    <ul class="list-disc pl-5 space-y-1 text-gray-300">
+                        <li>Operate Robotic Arm in Simulation</li>
+                        <li>Perform Robotic Program</li>
+                        <li>Operate Collaborative Robot (COBOT)</li>
+                        <li>Demonstrate Occupational Health & Safety (OHS)</li>
+                        <li>Analyze Industrial Sensors</li>
+                        <li>Operate Basic PLC</li>
+                        <li>Perform Relay & Pneumatic Sequence</li>
+                    </ul>
+                </div>
+                <a href="[Upload PDF]" target="_blank" class="inline-block mt-4 px-4 py-1.5 bg-gray-700 hover:bg-gray-600 text-white text-sm font-medium rounded-lg transition duration-200">
+                    Certificate: [Add PDF Link]
+                </a>
+            </div>
+        </div>
+        
+        <!-- Contact Information Section (EN) -->
+        <div class="section-card">
+            <h2 class="text-2xl font-semibold flex items-center mb-6">
+                <span class="mr-3 text-cyan-400">📩</span> Contact Information
+            </h2>
+
+            <div class="space-y-3 text-lg">
+                <p><span class="font-medium w-32 inline-block">Name:</span> MD. KHALID HASSAN</p>
+                <p><span class="font-medium w-32 inline-block">Email:</span> <a href="mailto:mdkhalidhasansakib123@gmail.com" class="link-style">mdkhalidhasansakib123@gmail.com</a></p>
+                <p><span class="font-medium w-32 inline-block">Phone:</span> <a href="tel:+8801572920519" class="link-style">+8801572920519</a></p>
+                <p><span class="font-medium w-32 inline-block">LinkedIn:</span> <a href="https://www.linkedin.com/in/md-khalid-hassan-" target="_blank" class="link-style">md-khalid-hassan-</a></p>
+                <div class="pt-3">
+                    <a href="[Add your CV link here]" target="_blank" class="inline-block px-6 py-2 bg-green-600 hover:bg-green-700 text-white font-medium rounded-lg transition duration-200">
+                        Download CV: [CV Link]
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer (EN) -->
+        <footer class="text-center text-sm mt-8 text-gray-500 pb-10">
+            <p>© 2025 MD. KHALID HASSAN. Industrial Robot Operator Portfolio.</p>
+        </footer>
+    </div>
+    <!-- END ENGLISH CONTENT BLOCK -->
+
+</div>
+
+<script>
+    // --- LANGUAGE TOGGLE SCRIPT ---
+    function toggleLanguage() {
+        const bnDiv = document.getElementById('lang-bn');
+        const enDiv = document.getElementById('lang-en');
+        const button = document.getElementById('langToggleBtn');
+        const searchInput = document.getElementById('mainSearchInput');
+        const isBnVisible = !bnDiv.classList.contains('hidden');
+
+        if (isBnVisible) {
+            // Currently showing Bangla, switch to English
+            bnDiv.classList.add('hidden');
+            enDiv.classList.remove('hidden');
+            button.textContent = 'বাংলায় দেখুন';
+            document.documentElement.lang = 'en';
+            document.title = 'MD. KHALID HASSAN - Industrial Robot Operator Portfolio';
+            searchInput.placeholder = 'Ask a question about skills (e.g., What is PLC Logic?)';
+        } else {
+            // Currently showing English, switch to Bangla
+            bnDiv.classList.remove('hidden');
+            enDiv.classList.add('hidden');
+            button.textContent = 'View in English';
+            document.documentElement.lang = 'bn';
+            document.title = 'মোঃ খালিদ হাসান - ইন্ডাস্ট্রিয়াল রোবট অপারেটর পোর্টফোলিও';
+            searchInput.placeholder = 'আপনার দক্ষতা সম্পর্কে প্রশ্ন করুন (যেমন: PLC Logic কী?)';
+        }
+        
+        // Clear search results when switching languages
+        const searchResultsArea = document.getElementById('searchResultsArea');
+        searchResultsArea.classList.add('hidden');
+    }
+
+    // Set initial state to Bangla and listen for Enter key on search input
+    document.addEventListener('DOMContentLoaded', () => {
+        document.getElementById('lang-en').classList.add('hidden');
+        document.getElementById('lang-bn').classList.remove('hidden');
+        document.title = 'মোঃ খালিদ হাসান - ইন্ডাস্ট্রিয়াল রোবট অপারেটর পোর্টফোলিও';
+        document.getElementById('mainSearchInput').placeholder = 'আপনার দক্ষতা সম্পর্কে প্রশ্ন করুন (যেমন: PLC Logic কী?)';
+
+        document.getElementById('mainSearchInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                handleSearchQuery();
+            }
+        });
+    });
+
+    // --- GEMINI API INTEGRATION LOGIC ---
+
+    const apiKey = ""; 
+    const LLM_MODEL = 'gemini-2.5-flash-preview-09-2025';
+    const TTS_MODEL = 'gemini-2.5-flash-preview-tts';
+    
+    // Helper function for exponential backoff
+    async function fetchWithRetry(url, options, maxRetries = 5) {
+        for (let i = 0; i < maxRetries; i++) {
+            try {
+                const response = await fetch(url, options);
+                if (response.status === 429 && i < maxRetries - 1) {
+                    const delay = Math.pow(2, i) * 1000 + Math.random() * 1000;
+                    await new Promise(resolve => setTimeout(resolve, delay));
+                    continue; // Retry the request
+                }
+                if (!response.ok) {
+                    const errorBody = await response.json();
+                    throw new Error(`API Error ${response.status}: ${errorBody.error.message}`);
+                }
+                return response;
+            } catch (error) {
+                if (i === maxRetries - 1) throw error;
+            }
+        }
+    }
+
+    // Base function to call Gemini API
+    async function callGeminiApi(payload, model) {
+        const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
+
+        const options = {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+        };
+
+        const response = await fetchWithRetry(apiUrl, options);
+        const result = await response.json();
+
+        if (result.candidates && result.candidates.length > 0 && result.candidates[0].content && result.candidates[0].content.parts && result.candidates[0].content.parts.length > 0) {
+            
+            // Extract text and grounding sources
+            const text = result.candidates[0].content.parts[0].text;
+            let sources = [];
+            const groundingMetadata = result.candidates[0].groundingMetadata;
+            if (groundingMetadata && groundingMetadata.groundingAttributions) {
+                sources = groundingMetadata.groundingAttributions
+                    .map(attribution => ({
+                        uri: attribution.web?.uri,
+                        title: attribution.web?.title,
+                    }))
+                    .filter(source => source.uri && source.title); 
+            }
+            
+            return { text: text, sources: sources, part: result.candidates[0].content.parts[0] };
+        } else {
+            throw new Error("Invalid or empty response from Gemini API.");
+        }
+    }
+
+    // Helper function to decode base64 string to ArrayBuffer
+    function base64ToArrayBuffer(base64) {
+        const binaryString = atob(base64);
+        const len = binaryString.length;
+        const bytes = new Uint8Array(len);
+        for (let i = 0; i < len; i++) {
+            bytes[i] = binaryString.charCodeAt(i);
+        }
+        return bytes.buffer;
+    }
+
+    // Helper function to convert raw PCM audio data to WAV format (required for browser playback)
+    function pcmToWav(pcm16, sampleRate = 16000) {
+        const numChannels = 1;
+        const bitDepth = 16;
+        const pcmData = pcm16; // Int16Array
+        const numSamples = pcmData.length;
+        const byteRate = numChannels * sampleRate * (bitDepth / 8);
+        const blockAlign = numChannels * (bitDepth / 8);
+        const dataSize = numSamples * blockAlign;
+        const buffer = new ArrayBuffer(44 + dataSize);
+        const view = new DataView(buffer);
+        let offset = 0;
+
+        // RIFF chunk
+        writeString('RIFF'); offset += 4;
+        view.setUint32(offset, 36 + dataSize, true); offset += 4;
+        writeString('WAVE'); offset += 4;
+
+        // FMT chunk
+        writeString('fmt '); offset += 4;
+        view.setUint32(offset, 16, true); offset += 4; // Sub-chunk size
+        view.setUint16(offset, 1, true); offset += 2; // Audio format (1 for PCM)
+        view.setUint16(offset, numChannels, true); offset += 2; // Number of channels
+        view.setUint32(offset, sampleRate, true); offset += 4; // Sample rate
+        view.setUint32(offset, byteRate, true); offset += 4; // Byte rate
+        view.setUint16(offset, blockAlign, true); offset += 2; // Block align
+        view.setUint16(offset, bitDepth, true); offset += 2; // Bit depth
+
+        // Data chunk
+        writeString('data'); offset += 4;
+        view.setUint32(offset, dataSize, true); offset += 4;
+
+        // Write PCM data
+        for (let i = 0; i < numSamples; i++) {
+            view.setInt16(offset, pcmData[i], true); offset += 2;
+        }
+
+        return new Blob([buffer], { type: 'audio/wav' });
+
+        function writeString(s) {
+            for (let i = 0; i < s.length; i++) {
+                view.setUint8(offset + i, s.charCodeAt(i));
+            }
+        }
+    }
+
+
+    async function handleSearchQuery() {
+        const searchInput = document.getElementById('mainSearchInput');
+        const searchResultsArea = document.getElementById('searchResultsArea');
+        const searchTitle = document.getElementById('searchTitle');
+        const searchTextOutput = document.getElementById('searchTextOutput');
+        const searchAudioPlayer = document.getElementById('searchAudioPlayer');
+        const searchStatus = document.getElementById('searchStatus');
+        const searchSources = document.getElementById('searchSources');
+        const searchButton = document.getElementById('searchButton');
+        const searchBtnText = document.getElementById('searchBtnText');
+
+        const query = searchInput.value.trim();
+        if (!query) {
+            searchStatus.textContent = "অনুগ্রহ করে একটি প্রশ্ন লিখুন / Please enter a question.";
+            searchStatus.classList.remove('hidden');
+            searchResultsArea.classList.remove('hidden');
+            searchAudioPlayer.classList.add('hidden');
+            searchTextOutput.textContent = '';
+            searchTitle.textContent = '';
+            searchSources.textContent = '';
+            return;
+        }
+
+        // Determine current language
+        const isBnVisible = !document.getElementById('lang-bn').classList.contains('hidden');
+        const lang = isBnVisible ? 'bn' : 'en';
+
+        const originalText = lang === 'bn' ? '🔍 Search Portfolio' : '🔍 Search Portfolio';
+        const loadingText = lang === 'bn' ? 'উত্তর খুঁজছি...' : 'Searching for Answer...';
+        
+        searchBtnText.innerHTML = `<span class="spinner mr-2"></span> ${loadingText}`;
+        searchButton.disabled = true;
+        searchResultsArea.classList.remove('hidden');
+        searchAudioPlayer.classList.add('hidden');
+        searchTextOutput.textContent = '';
+        searchTitle.textContent = lang === 'bn' ? `🔎 '${query}' এর জন্য উত্তর` : `🔎 Answer for '${query}'`;
+        searchSources.textContent = '';
+        searchStatus.classList.remove('hidden');
+        searchStatus.textContent = lang === 'bn' ? 'পোর্টফোলিও বিশ্লেষণ করে উত্তর তৈরি হচ্ছে...' : 'Analyzing portfolio to generate answer...';
+
+
+        try {
+            // --- Skills Data for Context ---
+            const skillsData = `
+                - Robot Jogging (Manual Mode), Home/Reference Position, Point Teaching (P1, P2, P3…)
+                - Basic Program Creation, Pick & Place Operation, Alarm Detection & Reset, Teach Pendant Handling
+                - Collaborative Robot (COBOT): Hand-Guiding, Drag-to-Teach, Safe Interaction & Soft Limits
+                - Automation & Industrial Skills: Basic PLC Logic, Sensor Analysis (Proximity, IR, Photoelectric), Relay Logic, Pneumatic Sequence Control, Safety Protocol (ISO 10218-1)
+                - Training: BITAC (Bangladesh Industrial Technical Assistance Centre) CBLM certified.
+                - Name: Md. Khalid Hassan
+            `;
+
+            // Step 1: Generate Text Explanation
+            const language = lang === 'bn' ? 'বাংলা' : 'English';
+            
+            // System prompt for Search Helper: Max 40 words, focus on portfolio skills
+            const systemPrompt = lang === 'bn' ? 
+                `আপনি মোঃ খালিদ হাসানের ইন্ডাস্ট্রিয়াল রোবট অপারেটর পোর্টফোলিওর জন্য একজন বিশেষজ্ঞ 'সার্চ হেল্পার'। প্রার্থীর দক্ষতা ও অভিজ্ঞতা (নিম্নলিখিত) এর উপর নির্ভর করে উত্তর দিন। জিজ্ঞাসা করা বিষয়টির একটি সংক্ষিপ্ত, পেশাদার এবং সরাসরি উত্তর দিন (সর্বোচ্চ ৪০ শব্দ)।`:
+                `You are an expert 'Search Helper' for MD. KHALID HASSAN's Industrial Robot Operator Portfolio. Answer based on the candidate's skills and experience (listed below). Provide a brief, professional, and direct answer to the query (max 40 words).`;
+            
+            const userQuery = lang === 'bn' ? 
+                `এই পোর্টফোলিওর দক্ষতা ব্যবহার করে এই প্রশ্নটির উত্তর দিন: "${query}"। দক্ষতা তালিকা: ${skillsData}`:
+                `Answer this question based on the portfolio skills: "${query}". Skills listed: ${skillsData}`;
+
+            const textPayload = {
+                contents: [{ parts: [{ text: userQuery }] }],
+                tools: [{ "google_search": {} }], 
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+            };
+
+            const textResult = await callGeminiApi(textPayload, LLM_MODEL);
+            const explanationText = textResult.text.trim();
+            const sources = textResult.sources;
+
+            if (!explanationText) {
+                 throw new Error("Text generation failed.");
+            }
+
+            searchTextOutput.textContent = explanationText;
+
+            // Display sources if available
+            if (sources.length > 0) {
+                const sourceHtml = sources.map((s, index) => 
+                    `<a href="${s.uri}" target="_blank" class="link-style hover:underline">${s.title || `Source ${index + 1}`}</a>`
+                ).join(', ');
+                searchSources.innerHTML = `<span class="font-bold">${lang === 'bn' ? 'তথ্যসূত্র: ' : 'Sources: '}</span> ${sourceHtml}`;
+            } else {
+                searchSources.textContent = lang === 'bn' ? 'কোনো বাহ্যিক তথ্যসূত্র পাওয়া যায়নি।' : 'No external sources found.';
+            }
+            
+            searchStatus.textContent = lang === 'bn' ? 'উত্তর তৈরি সম্পন্ন, এখন অডিও তৈরি হচ্ছে...' : 'Answer generated, now creating audio...';
+
+            // Step 2: Generate TTS Audio
+            const voiceName = 'Kore'; // Professional, firm voice
+            const ttsPayload = {
+                contents: [{ parts: [{ text: explanationText }] }],
+                generationConfig: {
+                    responseModalities: ["AUDIO"],
+                    speechConfig: {
+                        voiceConfig: {
+                            prebuiltVoiceConfig: { voiceName: voiceName }
+                        }
+                    }
+                },
+            };
+
+            const audioResult = await callGeminiApi(ttsPayload, TTS_MODEL);
+            const audioPart = audioResult.part;
+            const audioData = audioPart.inlineData?.data;
+            const mimeType = audioPart.inlineData?.mimeType;
+
+            if (!audioData || !mimeType || !mimeType.startsWith("audio/")) {
+                throw new Error("TTS audio data is missing or invalid.");
+            }
+
+            // Step 3: Convert PCM audio to WAV and prepare for playback
+            const sampleRateMatch = mimeType.match(/rate=(\d+)/);
+            const sampleRate = sampleRateMatch ? parseInt(sampleRateMatch[1], 10) : 16000;
+            
+            const pcmData = base64ToArrayBuffer(audioData);
+            const pcm16 = new Int16Array(pcmData);
+            const wavBlob = pcmToWav(pcm16, sampleRate);
+            
+            // Set audio player source
+            if (searchAudioPlayer.src) {
+                URL.revokeObjectURL(searchAudioPlayer.src);
+            }
+            searchAudioPlayer.src = URL.createObjectURL(wavBlob);
+            searchAudioPlayer.classList.remove('hidden');
+            searchStatus.classList.add('hidden');
+            searchAudioPlayer.play();
+
+        } catch (error) {
+            console.error("Search Helper/TTS Generation Error:", error);
+            searchStatus.textContent = lang === 'bn' ? 'দুঃখিত, উত্তর তৈরি করা যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।' : 'Sorry, could not generate answer. Please try again.';
+            searchStatus.classList.remove('hidden');
+            searchTextOutput.textContent = '';
+            searchAudioPlayer.classList.add('hidden');
+            searchSources.textContent = '';
+        } finally {
+            searchBtnText.innerHTML = originalText;
+            searchButton.disabled = false;
+        }
+    }
+</script>
+
+</body>
+</html>
